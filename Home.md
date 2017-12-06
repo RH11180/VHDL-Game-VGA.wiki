@@ -4,3 +4,7 @@ In this project, we will design a game. The game character needs to avoid obstac
 ## Design
 The whole project can be divided into four parts: audio input, game logic, image generation, and VGA output.  
 ## Contributions 
+## Known Issues
+## Intellectual Property
+## Conclusion
+## Reference
