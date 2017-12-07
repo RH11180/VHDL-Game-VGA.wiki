@@ -33,4 +33,10 @@ LCD Display Diagram:
 ## Conclusion
 Having practice on the application on portable microphone on DE2 115 board. Learning the idea of a low power kind of stereo CODEC WM8731
 ## Reference
+The VGA control code and LCD control was used from https://eewiki.net. 
+
+LCD Module Controller: https://eewiki.net/pages/viewpage.action?pageId=4096079
+
+VGA Controller: https://eewiki.net/pages/viewpage.action?pageId=15925278
+
 Audio CODEC datasheet: http://www.johnloomis.org/altera/DE2/Datasheets/Audio%20CODEC/WM8731_WM8731L.pdf
