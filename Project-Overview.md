@@ -18,6 +18,7 @@ The whole project can be divided into four sections: audio input, game logic & i
 ### Runqiu Hu https://github.com/RH11180/VHDL-Game-VGA/wiki/Contributions-Runqiu-Hu
 ## Known Issues
 ## Intellectual Property
+
 ## Conclusion
 Having practice on the application on portable microphone on DE2 115 board. Learning the idea of a low power kind of stereo CODEC WM8731
 ## Reference
