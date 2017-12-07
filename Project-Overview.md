@@ -42,3 +42,5 @@ LCD Module Controller: https://eewiki.net/pages/viewpage.action?pageId=4096079
 VGA Controller: https://eewiki.net/pages/viewpage.action?pageId=15925278
 
 Audio CODEC datasheet: http://www.johnloomis.org/altera/DE2/Datasheets/Audio%20CODEC/WM8731_WM8731L.pdf
+
+Audio system, experiment link, Laboratory Exercise 12:ftp://ftp.altera.com/up/pub/Intel_Material/Laboratory_Exercises/Digital_Logic/VHDL/lab12.pdf
