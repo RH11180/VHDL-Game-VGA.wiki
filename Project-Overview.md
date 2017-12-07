@@ -13,6 +13,7 @@ Example of Sound sampling diagram:
 
     The block diagram of WM8731 is also important to understand how the Audio CODEC function.
 Block diagram of WM8731：![](https://github.com/RH11180/VHDL-Game-VGA/blob/master/wm8731.PNG)
+
     The input and output ports supply the clock inputs connecting the Audio CODEC. The AUDIO CODEC system sample the sound input from microphone and then send to the AUDIO CODEC interface system and then the circuit will receive data from system and function.
     Microphone input is a high impedance, low capacitance input which we use in our design. The Microphone input includes a programmable volume adjustments and a mute function, allowing a matched interface to ADC and also preventing high frequency aliasing into audio band. Below is the Schematic of Microphone input
 
