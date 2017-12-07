@@ -4,7 +4,7 @@ In this project, we will design a game. The game character needs to avoid obstac
 ## Design
 The whole project can be divided into four parts: audio input, game logic & image generation, LCD display and VGA output.  
 ## Contributions 
-
+Haixu Dong: responseable for the audio input part. Converting sound input(which is an analog signal) into digital signal. This part can be done with the equipped AUDIO CODEC on DE2 115 board and can sampling 48000 sound sample per second. Figuring out how the Audio CODEC work, using the mic in port on board as input and change that to an either 1 or 0 input.
 ## Known Issues
 ## Intellectual Property
 ## Conclusion
