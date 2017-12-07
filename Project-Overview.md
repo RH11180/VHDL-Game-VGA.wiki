@@ -7,7 +7,7 @@ The whole project can be divided into four parts: audio input, game logic & imag
   
 ## Contributions 
 Haixu Dong
-Runqiu Hu
+
 ## Known Issues
 ## Intellectual Property
 ## Conclusion
