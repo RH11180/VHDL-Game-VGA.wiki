@@ -2,8 +2,10 @@
 ## Introduction
 In this project, we will design a game. The game character needs to avoid obstacle and gets as much time as it can. The game character will stay in place. Obstacle automatically move to the left, in order to achieve the effect of moving. What players have to do is use their own voice control game characters jump to avoid obstacles.
 ## Design
+### Top level diagram:
 ![](https://github.com/RH11180/VHDL-Game-VGA/blob/master/top%20level%20block%20diagram.png)
-The whole project can be divided into four parts: audio input, game logic & image generation, LCD display and VGA output.
+The whole project can be divided into four sections: audio input, game logic & image generation, LCD display and VGA output.
+### Section diagram:
   
 ## Contributions 
 ### Haixu Dong https://github.com/RH11180/VHDL-Game-VGA/wiki/Contributions-Haixu-Dong
