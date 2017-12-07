@@ -5,10 +5,11 @@ In this project, we will design a game. The game character needs to avoid obstac
 ### Top level diagram:
 ![](https://github.com/RH11180/VHDL-Game-VGA/blob/master/top%20level%20block%20diagram%20.png)
 The whole project can be divided into four sections: audio input, game logic & image generation, LCD display and VGA output.
-### Section diagram:
-  LCD display diagram:
+### Section Diagram:
+  LCD Display Diagram:
 ![](https://github.com/RH11180/VHDL-Game-VGA/blob/master/LCD%20block%20diagram.png)
-  VGA Output diagram:
+  VGA Output Diagram:
+![](https://github.com/RH11180/VHDL-Game-VGA/blob/master/vga_block_diagram.jpg)
 
 ## Contributions 
 ### Haixu Dong https://github.com/RH11180/VHDL-Game-VGA/wiki/Contributions-Haixu-Dong
