@@ -19,9 +19,11 @@ Block diagram of WM8731：![](https://github.com/RH11180/VHDL-Game-VGA/blob/mast
 ![](https://github.com/RH11180/VHDL-Game-VGA/blob/master/mic.PNG)
   
 LCD Display Diagram:
+
 ![](https://github.com/RH11180/VHDL-Game-VGA/blob/master/LCD%20block%20diagram.png)
 
   VGA Output Diagram:
+
 ![](https://github.com/RH11180/VHDL-Game-VGA/blob/master/vga_block_diagram.jpg)
 
 ## Contributions 
