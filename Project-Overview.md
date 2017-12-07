@@ -6,8 +6,8 @@ The whole project can be divided into four parts: audio input, game logic & imag
 ![](https://github.com/RH11180/VHDL-Game-VGA/blob/master/top%20level%20block%20diagram.png)
   
 ## Contributions 
-Haixu Dong
-Runqiu Hu https://github.com/RH11180/VHDL-Game-VGA/wiki/Contributions-Runqiu-Hu
+### Haixu Dong https://github.com/RH11180/VHDL-Game-VGA/wiki/Contributions-Haixu-Dong
+### Runqiu Hu https://github.com/RH11180/VHDL-Game-VGA/wiki/Contributions-Runqiu-Hu
 ## Known Issues
 ## Intellectual Property
 ## Conclusion
