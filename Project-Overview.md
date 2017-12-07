@@ -10,6 +10,10 @@ The whole project can be divided into four sections: audio input, game logic & i
 Example of Sound sampling diagram:
 ![](http://manual.audacityteam.org/o/m/images/e/e2/waveform_digital.png)
 
+    The block diagram of WM8731 is also important to understand how the Audio CODEC function.
+Block diagram of WM8731：![](https://github.com/RH11180/VHDL-Game-VGA/blob/master/wm8731.PNG)
+
+
   LCD Display Diagram:
 ![](https://github.com/RH11180/VHDL-Game-VGA/blob/master/LCD%20block%20diagram.png)
 
