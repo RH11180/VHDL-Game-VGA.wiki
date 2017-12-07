@@ -1,1 +1,1 @@
-Welcome to the VHDL-Game-VGA wiki!
+Runqiu Hu is responsible for the project's VGA output, lcd display and game logic & image generation section.
