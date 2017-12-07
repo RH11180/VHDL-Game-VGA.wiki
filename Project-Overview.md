@@ -6,7 +6,8 @@ The whole project can be divided into four parts: audio input, game logic & imag
 ![](https://github.com/RH11180/VHDL-Game-VGA/blob/master/top%20level%20block%20diagram.png)
   
 ## Contributions 
-Haixu Dong: responseable for the audio input part. Converting sound input(which is an analog signal) into digital signal. This part can be done with the equipped AUDIO CODEC on DE2 115 board and can sampling 48000 sound sample per second. Figuring out how the Audio CODEC work, using the mic in port on board as input and change that to an either 1 or 0 input.
+Haixu Dong
+Runqiu Hu
 ## Known Issues
 ## Intellectual Property
 ## Conclusion
