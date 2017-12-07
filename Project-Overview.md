@@ -8,4 +8,6 @@ Haixu Dong: responseable for the audio input part. Converting sound input(which 
 ## Known Issues
 ## Intellectual Property
 ## Conclusion
+Having practice on the application on portable microphone on DE2 115 board. Learning the idea of a low power kind of stereo CODEC WM8731
 ## Reference
+Audio CODEC datasheet: http://www.johnloomis.org/altera/DE2/Datasheets/Audio%20CODEC/WM8731_WM8731L.pdf
