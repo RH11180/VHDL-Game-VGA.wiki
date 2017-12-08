@@ -28,8 +28,8 @@ LCD Display Diagram:
 ![](https://github.com/RH11180/VHDL-Game-VGA/blob/master/vga_block_diagram.jpg)
 
 ## Contributions 
-### Haixu Dong https://github.com/RH11180/VHDL-Game-VGA/wiki/Contributions-Haixu-Dong
-### Runqiu Hu https://github.com/RH11180/VHDL-Game-VGA/wiki/Contributions-Runqiu-Hu
+### [Haixu Dong](https://github.com/RH11180/VHDL-Game-VGA/wiki/Contributions-Haixu-Dong)
+### [Runqiu Hu](https://github.com/RH11180/VHDL-Game-VGA/wiki/Contributions-Runqiu-Hu)
 ## Known Issues
 Unable to solve how the DE2 115 mic in function resulting in failure of audio input part. Possible solution is reference existing code(both VHDL and Verilog) online and try to understand their project first and then make modification.
 ## Intellectual Property
