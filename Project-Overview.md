@@ -35,7 +35,7 @@ LCD Display Diagram:
 ## Intellectual Property
 
 ## Conclusion
-Having practice on the application on portable microphone on DE2 115 board. Learning the idea of a low power kind of stereo CODEC WM8731
+We can not complete all of the original idea becasue the audio signals can not be correctly input to DE2-115. 
 ## Reference
 The VGA control code and LCD control was used from https://eewiki.net. 
 
