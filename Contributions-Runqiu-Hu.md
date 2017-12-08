@@ -1,1 +1,3 @@
-Runqiu Hu is responsible for the project's VGA output, lcd display and game logic & image generation section.
+Runqiu Hu is responsible for the project's VGA output, LCD display and game logic & image generation section.
+The original code of VGA output and LCD Display are from [eewiki](https://eewiki.net/). 
+What  I have done with the VGA output is to set the VGA  clock input 50 MHz to adapt the clock on DE2-115 board and output a 25 MHz pixel clock to drive the monitor. The original LCD display was used to display "123456789AB", I juse change into "GAME OVER". The game logic & image generation are my own code. 
