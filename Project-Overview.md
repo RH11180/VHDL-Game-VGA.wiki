@@ -35,7 +35,8 @@ LCD Display Diagram:
 ## Intellectual Property
 
 ## Conclusion
-We can not complete all of the original idea becasue the audio signals can not be correctly input to DE2-115. 
+We can not complete all of the original idea becasue the audio signals can not be correctly input to DE2-115. In this case, we use key3 on the DE2-115 board to be the control of the character. The rest of the program is working fine. Another deficiency is the image, whether it is character or obstacle we can only be displayed in the form of a square.
+Demo video: 
 ## Reference
 The VGA control code and LCD control was used from https://eewiki.net. 
 
