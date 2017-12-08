@@ -33,7 +33,7 @@ LCD Display Diagram:
 ## Known Issues
 Unable to solve how the DE2 115 mic in function resulting in failure of audio input part. Possible solution is reference existing code(both VHDL and Verilog) online and try to understand their project first and then make modification.
 ## Intellectual Property
-Game logic and image generation are original code. The start and end of it are marked in the . 
+Game logic and image generation are original code. The start and end of it are marked in the [code](https://github.com/RH11180/VHDL-Game-VGA/blob/master/vhdl_game_vga.vhd).  
 
 ## Conclusion
 We can not complete all of the original idea becasue the audio signals can not be correctly input to DE2-115. In this case, we use key3 on the DE2-115 board to be the control of the character. The rest of the program is working fine. Another deficiency is the image, whether it is character or obstacle we can only be displayed in the form of a square.
